@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa GAP Femenino: Mes 2 - Intensificación y Fuerza</title>
+    <meta name="description" content="El segundo mes del Programa GAP de Askesis se centra en el desarrollo de fuerza. Incrementa la intensidad y desafía a tus músculos para una tonificación superior.">
+    <!-- Google Fonts - Inter, Roboto, Lato, Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;700;900&family=Lato:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* --- ESTILOS BASE (Copiados de test web (9).html) --- */
+        :root {
+            --askesis-blue: #005A9C;
+            --askesis-green: #008037;
+            --askesis-orange: #F58220;
+            --askesis-dark: #121212;
+            --askesis-gray: #1E1E1E;
+            --askesis-light-gray: #CCCCCC; 
+            --askesis-text-white: #FFFFFF;
+            --askesis-border: #333333;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Montserrat', 'sans-serif';
+            line-height: 1.7;
+            background-color: var(--askesis-dark);
+            color: var(--askesis-light-gray);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .page-section {
+            padding: 5rem 1.5rem; 
+        }
+
+        .section-title { 
+            font-family: 'Roboto', sans-serif;
+            color: var(--askesis-text-white);
+            font-size: 2.5rem; 
+            font-weight: 900;
+            margin-bottom: 2.5rem; 
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--askesis-orange);
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--askesis-orange);
+            color: var(--askesis-dark) !important;
+            padding: 1rem 2.5rem; 
+            border-radius: 0.5rem;
+            font-size: 1.1rem; 
+            font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
+            text-align: center;
+            transition: background-color 0.3s ease, transform 0.3s ease; 
+        }
+        .cta-button:hover {
+             background-color: #d97019;
+             transform: scale(1.05); 
+        }
+
+        /* --- ESTILOS ESPECÍFICOS PARA ESTA PÁGINA --- */
+
+        /* Header Simple */
+        .simple-header {
+            background-color: var(--askesis-dark);
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--askesis-border);
+        }
+        .simple-header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .simple-header .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            text-decoration: none;
+        }
+        .simple-header .logo-img {
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            border: 2px solid var(--askesis-orange);
+        }
+        .simple-header .logo-text {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--askesis-text-white);
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        #hero-gap {
+            background-image: linear-gradient(rgba(18, 18, 18, 0.85), rgba(18, 18, 18, 0.85)), url('https://raw.githubusercontent.com/OmniaInBonum/WEB-Akesis/main/portada%20askesis.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: var(--askesis-text-white);
+            text-align: center;
+            padding: 6rem 1.5rem;
+        }
+        .hero-tag {
+            display: inline-block;
+            background-color: var(--askesis-green);
+            color: var(--askesis-text-white);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+        #hero-gap h1 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+        #hero-gap p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: 0 auto 2.5rem;
+            color: var(--askesis-light-gray);
+        }
+
+        /* Beneficios Section Cards */
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+        .benefit-card {
+            background-color: var(--askesis-gray);
+            border: 1px solid var(--askesis-border);
+            border-top: 4px solid var(--askesis-green);
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .benefit-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+        }
+        .benefit-card .icon {
+            font-size: 3rem;
+            color: var(--askesis-green);
+            margin-bottom: 1rem;
+        }
+        .benefit-card h3 {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.4rem;
+            color: var(--askesis-text-white);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Pestañas del Programa */
+        .tabs-container {
+            width: 100%;
+        }
+        .tab-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            border-bottom: 2px solid var(--askesis-border);
+            margin-bottom: 2rem;
+        }
+        .tab-button {
+            padding: 1rem 1.5rem;
+            cursor: pointer;
+            background-color: transparent;
+            border: none;
+            border-bottom: 4px solid transparent;
+            color: var(--askesis-light-gray);
+            font-size: 1.1rem;
+            font-weight: 600;
+            font-family: 'Roboto', sans-serif;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+        }
+        .tab-button:hover {
+            color: var(--askesis-orange);
+        }
+        .tab-button.active {
+            color: var(--askesis-text-white);
+            border-bottom-color: var(--askesis-orange);
+        }
+        .tab-pane {
+            display: none;
+        }
+        .tab-pane.active {
+            display: block;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Contenido de cada día */
+        .day-container {
+            background-color: var(--askesis-gray);
+            border-radius: 8px;
+            border: 1px solid var(--askesis-border);
+            margin-bottom: 2rem;
+            overflow: hidden;
+        }
+        .day-title {
+            background-color: #2a2a2a;
+            padding: 1.2rem 1.5rem;
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--askesis-text-white);
+            border-bottom: 1px solid var(--askesis-border);
+        }
+        .day-content {
+            padding: 1.5rem;
+        }
+        .phase-title {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--askesis-orange);
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--askesis-border);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+        .exercise-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            margin-bottom: 2rem;
+        }
+        .exercise-table th, .exercise-table td {
+            padding: 0.8rem;
+            text-align: left;
+            border-bottom: 1px solid var(--askesis-border);
+        }
+        .exercise-table th {
+            color: var(--askesis-text-white);
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+        .exercise-table td {
+            font-size: 0.95rem;
+        }
+        .exercise-table .exercise-name {
+            font-weight: 600;
+            color: var(--askesis-text-white);
+        }
+        .exercise-table .video-link {
+            color: var(--askesis-blue);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        .exercise-table .video-link:hover {
+            color: #007bff;
+        }
+        .why-text {
+            background-color: var(--askesis-dark);
+            border-left: 3px solid var(--askesis-green);
+            padding: 1rem;
+            margin-bottom: 2rem;
+            font-style: italic;
+            font-size: 0.9rem;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        /* Footer Simple */
+        .simple-footer {
+            text-align: center;
+            padding: 2rem 1rem;
+            border-top: 1px solid var(--askesis-border);
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        @media (max-width: 768px) {
+            #hero-gap h1 { font-size: 2.5rem; }
+            #hero-gap p { font-size: 1.1rem; }
+            .section-title { font-size: 2rem; }
+            .tab-buttons { justify-content: center; }
+            .tab-button { padding: 0.8rem 1rem; font-size: 1rem; }
+            .exercise-table th, .exercise-table td { padding: 0.6rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="simple-header">
+        <div class="container">
+            <!-- Enlaces actualizados para el logo y el texto -->
+            <a href="https://omniainbonum.github.io/web-test/test%20web.html" class="logo-container">
+                <img src="https://raw.githubusercontent.com/OmniaInBonum/web-test/main/Logo%20Askesis.jpg" alt="Logo Askesis" class="logo-img">
+                <span class="logo-text">Askesis</span>
+            </a>
+            <!-- Enlace actualizado para el botón de volver -->
+            <a href="https://omniainbonum.github.io/web-test/test%20web.html" class="cta-button" style="padding: 0.5rem 1rem; font-size: 0.8rem;">Volver al Sitio Principal</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero-gap">
+            <div class="container">
+                <span class="hero-tag">Programa GAP Femenino</span>
+                <h1>Mes 2: Intensificación y Desarrollo de Fuerza</h1>
+                <p>El siguiente paso en tu viaje de transformación. Este mes está diseñado para aumentar tu fuerza, optimizar tu rendimiento y llevar tu tonificación al siguiente nivel.</p>
+            </div>
+        </section>
+
+        <section id="benefits" class="page-section">
+            <div class="container">
+                <h2 class="section-title" style="border-color: var(--askesis-green);">¿Qué Lograrás este Mes?</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="icon"><i class="fas fa-dumbbell"></i></div>
+                        <h3>Aumento de tu fuerza</h3>
+                        <p>Incrementarás las cargas en los ejercicios principales para desafiar a tus músculos y volverte más fuerte en cada sesión.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon"><i class="fas fa-bolt"></i></div>
+                        <h3>Eficiencia Muscular</h3>
+                        <p>Aprenderás a optimizar los rangos de repeticiones para favorecer la ganancia de fuerza muscular, logrando resultados más rápidos.</p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="icon"><i class="fas fa-arrows-spin"></i></div>
+                        <h3>Adaptación Constante</h3>
+                        <p>Evitarás el estancamiento al incorporar nuevas variantes de ejercicios que estimularán tus músculos desde diferentes ángulos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="program-details" class="page-section" style="background-color: #0A0A0A;">
+            <div class="container">
+                <h2 class="section-title">Tu Plan de Entrenamiento Detallado</h2>
+                <div class="tabs-container">
+                    <div class="tab-buttons">
+                        <button class="tab-button active" data-target="semana1">Semana 1</button>
+                        <button class="tab-button" data-target="semana2">Semana 2</button>
+                        <button class="tab-button" data-target="semana3">Semana 3</button>
+                        <button class="tab-button" data-target="semana4">Semana 4</button>
+                    </div>
+                    <div class="tab-content">
+                        <!-- Semana 1: Adaptación a la Intensidad -->
+                        <div id="semana1" class="tab-pane active">
+                            <h3 style="font-size: 1.8rem; text-align: center; margin-bottom: 2rem; color: var(--askesis-text-white);">Semana 1: Adaptación a la Intensidad</h3>
+                            <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">El objetivo de esta semana es familiarizarte con las nuevas cargas y variantes de ejercicios. Aún con más peso, la técnica es tu prioridad. Incrementa el peso en los ejercicios principales si tu técnica es impecable.</p>
+
+                            <!-- Día 1 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 1: Enfoque en Fuerza de Glúteos</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                    <p class="why-text"><strong>¿Por qué?</strong> Un buen calentamiento es crucial al levantar más peso. Prepara tus articulaciones y activa los glúteos de forma específica para prevenir lesiones.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Clam Shell (con banda)</td><td>3 series x 15 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=clam+shell+exercise+band" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Puente de Glúteos (con peso corporal)</td><td>3 series x 20 reps</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=puente+de+gluteos" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                     <p class="why-text"><strong>¿Por qué?</strong> Nos centramos en movimientos clave para el desarrollo de fuerza, ajustando el número de repeticiones para un estímulo óptimo.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla Profunda (con peso)</td><td>4 x 8-10</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+profunda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Hip Thrust (con barra o mancuerna pesada)</td><td>4 x 10-12</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=hip+thrust" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Peso Muerto Rumano</td><td>3 x 10-12</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=peso+muerto+rumano" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Plancha lateral</td><td>3 x 30-45 seg (cada lado)</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=plancha+lateral" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                     <p class="why-text"><strong>¿Por qué?</strong> Unos estiramientos adecuados ayudan a la recuperación muscular y mejoran la flexibilidad, previniendo la rigidez.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de piriforme</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+piriforme" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps de pie</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Día 2 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 2: Enfoque en Piernas y Abdomen</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                    <p class="why-text">Prepara tus músculos de las piernas para los movimientos unilaterales y el trabajo de fuerza de hoy.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancadas con peso corporal</td><td>3 series x 10 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=zancadas+peso+corporal" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla Búlgara (con peso corporal)</td><td>2 series x 8 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+bulgara+peso+corporal" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                    <p class="why-text">Hoy nos enfocamos en el trabajo de fuerza unilateral, lo que ayuda a corregir desequilibrios musculares.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla Búlgara (con mancuernas)</td><td>4 x 8-10 (cada lado)</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+bulgara+con+mancuernas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancada Inversa (con peso)</td><td>4 x 10-12 (cada lado)</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=zancada+inversa+con+peso" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Puente de Glúteos a una pierna</td><td>3 x 12 (cada lado)</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=puente+de+gluteos+una+pierna" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Crunches con elevación de piernas</td><td>3 x 15-20</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=crunches+elevacion+de+piernas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Estiramientos esenciales para la recuperación y la flexibilidad.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de isquiotibiales sentado</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+isquiotibiales+sentado" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento mariposa (Butterfly stretch)</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+mariposa" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            
+                            <!-- Día 3 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 3: Circuito de Potencia y Resistencia</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento</h4>
+                                    <p class="why-text">Realiza 5 minutos de movilidad articular y 2 series de 15 sentadillas y 15 zancadas con peso corporal para preparar el cuerpo.</p>
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal (Circuito)</h4>
+                                    <p class="why-text"><strong>Instrucciones:</strong> Realiza 4 rondas del siguiente circuito. Descansa 60-90 segundos entre rondas. El objetivo es completar el circuito con la mejor técnica posible, no a toda prisa.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Reps</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla con salto</td><td>10-12 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+con+salto" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla de sumo (con peso)</td><td>12-15 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+de+sumo" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Mountain Climbers</td><td>40 seg</td><td><a href="https://www.youtube.com/results?search_query=mountain+climbers" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Patada de glúteo de pie</td><td>15-20 reps (cada pierna)</td><td><a href="https://www.youtube.com/results?search_query=patada+de+gluteo+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Finaliza con estiramientos estáticos para ayudar a la recuperación y reducir el dolor muscular.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps y psoas</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+psoas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de gemelos en pared</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+gemelos+en+pared" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Semana 2: Consolidación de la Fuerza -->
+                        <div id="semana2" class="tab-pane">
+                            <h3 style="font-size: 1.8rem; text-align: center; margin-bottom: 2rem; color: var(--askesis-text-white);">Semana 2: Consolidación de la Fuerza</h3>
+                            <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">Mantén los mismos ejercicios, pero concéntrate en aumentar la carga en los ejercicios principales si tu técnica lo permite. Si no tienes más peso, aumenta el tiempo de tensión muscular, por ejemplo, bajando más lento en las sentadillas.</p>
+                             <!-- Día 1 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 1: Enfoque en Fuerza de Glúteos</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                    <p class="why-text">Realiza el mismo calentamiento que la semana 1 para preparar el cuerpo.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Clam Shell (con banda)</td><td>3 series x 15 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=clam+shell+exercise+band" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Puente de Glúteos (con peso corporal)</td><td>3 series x 20 reps</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=puente+de+gluteos" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                    <p class="why-text">Aumenta las cargas en los ejercicios principales o el número de repeticiones si no tienes más peso disponible.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla Profunda</td><td>4 x 8-10 (más peso)</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+profunda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Hip Thrust</td><td>4 x 10-12 (más peso)</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=hip+thrust" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Peso Muerto Rumano</td><td>3 x 10-12 (más peso)</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=peso+muerto+rumano" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Plancha lateral</td><td>3 x 45-60 seg (cada lado)</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=plancha+lateral" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Ayuda a tus músculos a recuperarse con estiramientos estáticos.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de piriforme</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+piriforme" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps de pie</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Día 2 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 2: Enfoque en Piernas y Abdomen</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                    <p class="why-text">Repite el calentamiento de la semana 1, asegurando que tus músculos están listos para el trabajo de fuerza unilateral.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancadas con peso corporal</td><td>3 series x 12 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=zancadas+peso+corporal" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla Búlgara (con peso corporal)</td><td>3 series x 10 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+bulgara+peso+corporal" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                    <p class="why-text">Aumenta las series para los ejercicios de piernas y el número de repeticiones en el ejercicio de abdomen.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla Búlgara (con mancuernas)</td><td>4 x 8-10 (cada lado, más peso)</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+bulgara+con+mancuernas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancada Inversa</td><td>4 x 10-12 (cada lado, más peso)</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=zancada+inversa+con+peso" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Puente de Glúteos a una pierna</td><td>4 x 12 (cada lado)</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=puente+de+gluteos+una+pierna" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Crunches con elevación de piernas</td><td>4 x 20-25</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=crunches+elevacion+de+piernas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Ayuda a tus músculos a recuperarse con estiramientos estáticos.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de isquiotibiales sentado</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+isquiotibiales+sentado" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento mariposa</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+mariposa" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            
+                            <!-- Día 3 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 3: Circuito de Potencia y Resistencia</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento</h4>
+                                    <p class="why-text">Realiza 5 minutos de movilidad articular y 3 series de 15 sentadillas y 15 zancadas con peso corporal para preparar el cuerpo.</p>
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal (Circuito)</h4>
+                                    <p class="why-text"><strong>Instrucciones:</strong> Realiza 5 rondas del siguiente circuito. Reduce el descanso a 60 segundos entre rondas para aumentar la intensidad.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Reps</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla con salto</td><td>10-12 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+con+salto" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla de sumo (con peso)</td><td>15-20 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+de+sumo" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Mountain Climbers</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=mountain+climbers" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Patada de glúteo de pie</td><td>15-20 reps (cada pierna)</td><td><a href="https://www.youtube.com/results?search_query=patada+de+gluteo+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Realiza los mismos estiramientos que en el día anterior.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps y psoas</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+psoas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de gemelos en pared</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+gemelos+en+pared" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Semana 3: Introducción de Variantes -->
+                        <div id="semana3" class="tab-pane">
+                            <h3 style="font-size: 1.8rem; text-align: center; margin-bottom: 2rem; color: var(--askesis-text-white);">Semana 3: Introducción de Variantes</h3>
+                             <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">Esta semana incorpora nuevos ejercicios para estimular a tus músculos de forma diferente, evitando el estancamiento. Aumenta el peso si puedes mantener la forma correcta.</p>
+                            <!-- Día 1 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 1: Enfoque en Glúteos y Core</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                     <p class="why-text">Añade una variante de activación para preparar tus glúteos de forma más completa.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Puente de Glúteos (con banda)</td><td>3 series x 20 reps</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=puente+de+gluteos+con+banda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Cangrejo con banda (Crab Walk)</td><td>3 series x 15 pasos (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=crab+walk+banda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                    <p class="why-text">Hoy introducimos la sentadilla de sumo para un mayor enfoque en el interior de los muslos y los glúteos.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla de Sumo (con peso)</td><td>4 x 10-12</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+de+sumo" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Hip Thrust a una pierna</td><td>4 x 8-10 (cada lado)</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=hip+thrust+una+pierna" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Peso Muerto Rumano</td><td>3 x 10</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=peso+muerto+rumano" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Elevación de piernas acostada</td><td>3 x 15-20</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=elevacion+de+piernas+acostada" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                     <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Estiramientos esenciales para la recuperación y la flexibilidad.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de piriforme</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+piriforme" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps de pie</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Día 2 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 2: Enfoque en Piernas y Abdomen</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                    <p class="why-text">Prepara tus piernas para el trabajo unilateral y la nueva variante de sentadilla.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla Búlgara (con peso corporal)</td><td>3 series x 10 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+bulgara+peso+corporal" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancada con pulsos</td><td>2 series x 10 pulsos (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=zancada+con+pulsos" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                    <p class="why-text">Introducimos la Sentadilla Pistol Asistida para mejorar la fuerza y el equilibrio en una sola pierna.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla Pistol Asistida</td><td>4 x 6-8 (cada lado)</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+pistol+asistida" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancada Búlgara (con peso)</td><td>4 x 10 (cada lado)</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=zancada+bulgara+con+peso" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Patada de glúteo en máquina o con banda</td><td>3 x 15 (cada lado)</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=patada+de+gluteo+con+banda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Elevación de piernas acostada</td><td>3 x 15</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=elevacion+de+piernas+acostada" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Estiramientos esenciales para la recuperación y la flexibilidad.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de isquiotibiales sentado</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+isquiotibiales+sentado" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento mariposa</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+mariposa" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            
+                            <!-- Día 3 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 3: Circuito de Resistencia</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento</h4>
+                                    <p class="why-text">Realiza 5 minutos de movilidad articular y 3 series de 15 sentadillas y 15 zancadas con peso corporal para preparar el cuerpo.</p>
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal (Circuito)</h4>
+                                    <p class="why-text"><strong>Instrucciones:</strong> Realiza 5 rondas del siguiente circuito. Reduce el descanso a 45 segundos entre rondas.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Reps</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla con salto</td><td>10-12 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+con+salto" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla de sumo (con peso)</td><td>15-20 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+de+sumo" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Mountain Climbers</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=mountain+climbers" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Patada de glúteo de pie</td><td>15-20 reps (cada pierna)</td><td><a href="https://www.youtube.com/results?search_query=patada+de+gluteo+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Realiza los mismos estiramientos que en el día anterior.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps y psoas</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+psoas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de gemelos en pared</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+gemelos+en+pared" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Semana 4: Pico de Fuerza -->
+                        <div id="semana4" class="tab-pane">
+                             <h3 style="font-size: 1.8rem; text-align: center; margin-bottom: 2rem; color: var(--askesis-text-white);">Semana 4: Pico de Fuerza</h3>
+                             <p style="text-align: center; max-width: 800px; margin: 0 auto 2rem;">Esta semana es el momento de poner a prueba tu fuerza y la resistencia ganada. Reduce el número de repeticiones en los ejercicios principales para poder utilizar el peso máximo que puedas manejar con buena técnica.</p>
+                            <!-- Día 1 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 1: Enfoque en Glúteos y Core</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                     <p class="why-text">Calentamiento crucial para un entrenamiento de fuerza. Realiza la activación y añade una serie extra para calentar los músculos de forma progresiva.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Puente de Glúteos (con banda)</td><td>4 series x 15 reps</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=puente+de+gluteos+con+banda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Cangrejo con banda</td><td>4 series x 15 pasos (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=crab+walk+banda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                    <p class="why-text">Céntrate en levantar el mayor peso posible con un rango de repeticiones bajo para estimular la fuerza máxima. Realiza una serie de calentamiento con peso ligero antes de cada ejercicio principal.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla de Sumo (con peso pesado)</td><td>4 x 6-8</td><td>120 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+de+sumo" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Hip Thrust con peso</td><td>4 x 8-10</td><td>120 seg</td><td><a href="https://www.youtube.com/results?search_query=hip+thrust+con+peso" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Peso Muerto Rumano</td><td>3 x 8-10</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=peso+muerto+rumano" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Elevación de piernas acostada</td><td>3 x 15</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=elevacion+de+piernas+acostada" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                     <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Estiramientos esenciales para la recuperación y la flexibilidad.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de piriforme</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+piriforme" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps de pie</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                            <!-- Día 2 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 2: Enfoque en Piernas y Abdomen</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento y Activación</h4>
+                                    <p class="why-text">Calentamiento crucial para un entrenamiento de fuerza. Realiza la activación y añade una serie extra para calentar los músculos de forma progresiva.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración / Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Movilidad articular tren inferior</td><td>5 min</td><td>--</td><td><a href="https://www.youtube.com/results?search_query=movilidad+articular+tren+inferior" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla Búlgara (con peso corporal)</td><td>4 series x 10 reps (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+bulgara+peso+corporal" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancada con pulsos</td><td>3 series x 12 pulsos (cada lado)</td><td>30 seg</td><td><a href="https://www.youtube.com/results?search_query=zancada+con+pulsos" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal</h4>
+                                    <p class="why-text">Céntrate en la fuerza con repeticiones más bajas y mayor peso. Si no puedes aumentar el peso, haz las repeticiones más lentas para mayor tensión muscular.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Series x Reps</th><th>Descanso</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla Pistol Asistida</td><td>4 x 6-8 (cada lado)</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+pistol+asistida" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Zancada Búlgara (con peso)</td><td>4 x 8-10 (cada lado)</td><td>90 seg</td><td><a href="https://www.youtube.com/results?search_query=zancada+bulgara+con+peso" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Patada de glúteo en máquina o con banda</td><td>4 x 12 (cada lado)</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=patada+de+gluteo+con+banda" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Elevación de piernas acostada</td><td>4 x 15-20</td><td>60 seg</td><td><a href="https://www.youtube.com/results?search_query=elevacion+de+piernas+acostada" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Estiramientos esenciales para la recuperación y la flexibilidad.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de isquiotibiales sentado</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+isquiotibiales+sentado" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento mariposa</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+mariposa" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+
+                             <!-- Día 3 -->
+                            <div class="day-container">
+                                <div class="day-title">Día 3: Circuito de Resistencia Final</div>
+                                <div class="day-content">
+                                    <h4 class="phase-title"><i class="fas fa-fire"></i> Fase 1: Calentamiento</h4>
+                                    <p class="why-text">Prepara el cuerpo para un último desafío con 5 minutos de movilidad y 3 series de 15 sentadillas y 15 zancadas con peso corporal.</p>
+                                    <h4 class="phase-title"><i class="fas fa-dumbbell"></i> Fase 2: Bloque Principal (Circuito)</h4>
+                                    <p class="why-text"><strong>Instrucciones:</strong> Realiza 6 rondas del siguiente circuito. El objetivo es completar el circuito con la mayor velocidad posible, manteniendo la técnica. Descansa solo 45 segundos entre rondas.</p>
+                                    <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Reps</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Sentadilla con salto</td><td>10-12 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+con+salto" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Sentadilla de sumo (con peso)</td><td>15-20 reps</td><td><a href="https://www.youtube.com/results?search_query=sentadilla+de+sumo" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Mountain Climbers</td><td>45 seg</td><td><a href="https://www.youtube.com/results?search_query=mountain+climbers" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Patada de glúteo de pie</td><td>15-20 reps (cada pierna)</td><td><a href="https://www.youtube.com/results?search_query=patada+de+gluteo+de+pie" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                    <h4 class="phase-title"><i class="fas fa-snowflake"></i> Fase 3: Vuelta a la Calma</h4>
+                                    <p class="why-text">Termina con estiramientos estáticos para ayudar a la recuperación y la flexibilidad.</p>
+                                     <table class="exercise-table">
+                                        <thead><tr><th>Ejercicio</th><th>Duración</th><th>Video</th></tr></thead>
+                                        <tbody>
+                                            <tr><td class="exercise-name">Estiramiento de cuádriceps y psoas</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+cuadriceps+psoas" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                            <tr><td class="exercise-name">Estiramiento de gemelos en pared</td><td>30 seg cada lado</td><td><a href="https://www.youtube.com/results?search_query=estiramiento+gemelos+en+pared" target="_blank" class="video-link">Ver <i class="fas fa-video"></i></a></td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="simple-footer">
+        <p>© <span id="currentYear"></span> Askesis. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Update the footer year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+            // Tabs logic
+            const tabButtons = document.querySelectorAll('.tab-button');
+            const tabPanes = document.querySelectorAll('.tab-pane');
+
+            tabButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const targetId = button.getAttribute('data-target');
+                    
+                    // Update buttons
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    button.classList.add('active');
+
+                    // Update panels
+                    tabPanes.forEach(pane => {
+                        if (pane.id === targetId) {
+                            pane.classList.add('active');
+                        } else {
+                            pane.classList.remove('active');
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
